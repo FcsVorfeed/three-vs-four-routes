@@ -1,0 +1,348 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release) --trust=0 -DwarningAsError=true -j2
+Audit14.lean 6e8a3a4f3b53f617e38ba99e05446666c2300399551aebc955445f3258951681
+Coherence.lean 8803b2ba5037c53adedb17c5bf25de4366659376188bb21eaddb4902bdff9687
+Counting.lean ffaf3db891454ca6e1223704bc486d823ce16befd6de22a45803fcdaad180e04
+EdgeLift.lean a4893d74f6b62b3af8dad2c7b624c84d18df8348af46175f86b036df636101e1
+Endpoint.lean c8c4e329dfeaaa19739473ad68d2b708c045558446c2312b65c9d7bdf1013282
+ExactMask.lean 996c5a79c87962c001137024a42c5785c309bf0818f2317c37597be793010b8e
+Lengths.lean 731c7037ff9b589a2e81dc70e543eebc6b7ea86e075c3e365ad1ae19e0925695
+LocalDiff.lean 5861001594bf6bb49754106a824f5ac6b7f5455db21552baa39557c01956c62b
+Matching.lean a96de065632d5cc3bce69a9d3cf295f23ce3e70e13cc01a027b262a66d1a190d
+MatchingBounds.lean d000f4378c639a056384b0b6fbea123f504077391d6ebe260bf8941f80d5f052
+Paths.lean d6cc135a299f377e4d184d21eadd5f8399c1ad37b86550e3ca97ff9f77f7b68b
+Questions.lean b0c40e6c3ef7b5edba1d3357dd456a15da9a0dd8570f2b9c2e39131b02cb6927
+ReachCoh.lean 471a4c5f259a6b53d2c3d77ea4562dabfa884d35c534cd633040ed43a8abfc15
+Stability.lean 9820179e392cd5fd9f0c4901ca2615f304e53cc36b79e6e750462ba3afa2d5ad
+Timed.lean a550cdc7d5f4f991d67124b5fc73e7b99804f4aa8aef1c983ac8b3f3b408effd
+TimedMatching.lean ca4724892770806ab796354ed5c617b41a8b9fb2860bfd5ce7730354b35a9996
+'Endpoint.endpoint' depends on axioms: [propext, Quot.sound]
+'Endpoint.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Endpoint.no_infinite_run' depends on axioms: [propext, Quot.sound]
+'Endpoint.constant_iff_unsat' depends on axioms: [propext]
+'Endpoint.ghz_no_table' does not depend on any axioms
+'Endpoint.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.triangular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.step_projects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.step_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.edge_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.no_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.can_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.worst_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.sharp_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeLift.chain_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Durable.target_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Durable.exact_criteria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Durable.dead_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Durable.three_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Durable.sharp_chain' depends on axioms: [propext, Quot.sound]
+'Counting.assignments_unique' depends on axioms: [propext, Quot.sound]
+'Counting.assignments_cover' depends on axioms: [propext, Quot.sound]
+'Counting.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counting.same_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counting.fiber_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counting.fixed_output_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counting.interior_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.expand_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.run_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.longest_same_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.prefix_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.terminal_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.highest_finishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.highest_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lengths.high_run_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.budget_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.matching_budget' depends on axioms: [propext, Quot.sound]
+'Matching.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.exact_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.partial_prefix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.partial_terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paths.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paths.walk_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paths.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paths.terminal_iff_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paths.possible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paths.fixed_product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coherence.same_block' depends on axioms: [propext, Quot.sound]
+'Coherence.off_diagonal' depends on axioms: [propext, Quot.sound]
+'Coherence.maps_fibres' depends on axioms: [propext, Quot.sound]
+'Coherence.correction_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coherence.equal_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.priority_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.guided_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.guided_finish_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.erase_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.guided_terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.guided_hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.full_length_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Timed.predicate_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedMatching.same_terminal_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedMatching.initial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedMatching.perfect_iff_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedMatching.perfect_iff_priority_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchingBounds.prefix_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchingBounds.terminal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchingBounds.same_terminal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchingBounds.hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Audit14.encodes : {Z T : Type} → (T → Bool) → Wires (Wire Z T) → Prop :=
+fun {Z T} p s => ∀ (u : T), s.bit (Wire.left u) = p u ∧ s.bit (Wire.right u) = p u
+def Audit14.observed : {V E : Type} → [DecidableEq V] → Graph V E → (E → Bool) → Wires E → (V → Bool) × (E → Bool) :=
+fun {V E} [DecidableEq V] g seen s => (Counting.syndrome g s, fun e => if seen e = true then s.bit e else false)
+Questions.title_iff {X H Y : Type} (legal : X → H → Prop) (F : X → H → Y) (f : X → Y)
+  (existsRun : ∀ (x : X), ∃ h, legal x h) :
+  (∀ (x : X) (h : H), legal x h → F x h = f x) ↔ ∀ (x : X) (y : Y), (∃ h, legal x h ∧ F x h = y) ↔ y = f x
+MatchingBounds.same_terminal_exact {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {p : T → Bool} (perfect : Perfect I p) :
+  ∃ f,
+    Stop I f ∧
+      pin f ∧
+        f.output = false ∧
+          ∀ (k : Nat), Run I k initial f ↔ 8 * I.zs.items.length ≤ k ∧ k ≤ 10 * I.zs.items.length ∧ k % 2 = 0
+Audit14.prescribed_matching {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {p : T → Bool} (h : Perfect I p) :
+  ∃ f,
+    encodes p f ∧
+      Stop I f ∧
+        pin f ∧
+          f.output = false ∧
+            ∀ (k : Nat), Run I k initial f ↔ 8 * I.zs.items.length ≤ k ∧ k ≤ 10 * I.zs.items.length ∧ k % 2 = 0
+Audit14.hidden_completions {V E : Type} [DecidableEq V] (g : Graph V E) [DecidableEq E]
+  [DecidableEq ((V → Bool) × (E → Bool))] (seen : E → Bool) (a b : Wires E) :
+  Counting.multiplicity (Counting.allWires g) (observed g seen) (observed g seen a) =
+    Counting.multiplicity (Counting.allWires g) (observed g seen) (observed g seen b)
+'Audit14.assigned_not_stable' depends on axioms: [propext, Quot.sound]
+'Audit14.decode_unique' depends on axioms: [Quot.sound]
+'Audit14.prescribed_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit14.prescribed_priority {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {p : T → Bool} (h : Perfect I p) :
+  ∃ f,
+    encodes p f ∧
+      Stop I f ∧
+        pin f ∧
+          f.output = false ∧
+            ∀ (pick : Wires (Wire Z T) → Node X Y Z T),
+              Timed.Priority (graph I) ⋯ inputs pick →
+                Timed.Guided (graph I) ⋯ inputs pick (10 * I.zs.items.length) initial f
+Audit14.decode_reachable {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {n : Nat} {s : Wires (Wire Z T)} (r : Run I n initial s) (ok : pin s) :
+  ∃ p, Perfect I p ∧ encodes p s
+'Audit14.prescribed_priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.decode_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit14.terminal_unique {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {s t : Wires (Wire Z T)} {m n : Nat} {p : T → Bool} (rs : Run I m initial s) (hs : Stop I s)
+  (gs : pin s) (es : encodes p s) (rt : Run I n initial t) (ht : Stop I t) (gt : pin t) (et : encodes p t) : s = t
+'Audit14.terminal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.hidden_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+nanoda_bin 0.4.33 46dcca5533b534a90f2fe0f38baff08f09dcb0524ac88c2bbac11308e1ba790d
+def Paths.Terminal : {V E : Type} →
+  [DecidableEq E] →
+    [DecidableEq V] →
+      (g : EdgeLift.Graph V E) → EdgeLift.Connected g → (V → Bool) → EdgeLift.Wires E → EdgeLift.Wires E → Prop :=
+fun {V E} [DecidableEq E] [DecidableEq V] g hc input s t =>
+  (∃ n, EdgeLift.Repairs g hc input n s t) ∧ ¬∃ u, EdgeLift.Repair g hc input t u
+inductive Paths.Route : {V E : Type} →
+  [DecidableEq E] → (g : EdgeLift.Graph V E) → EdgeLift.Connected g → V → EdgeLift.Wires E → Prop
+number of parameters: 5
+constructors:
+Paths.Route.finish : ∀ {V E : Type} [inst : DecidableEq E] {g : EdgeLift.Graph V E} {hc : EdgeLift.Connected g},
+  Paths.Route g hc g.port (EdgeLift.outputFlip Paths.zero)
+Paths.Route.step : ∀ {V E : Type} [inst : DecidableEq E] {g : EdgeLift.Graph V E} {hc : EdgeLift.Connected g} {v w : V}
+  {e : E} {p : EdgeLift.Wires E},
+  EdgeLift.Joins g e v w →
+    EdgeLift.distance g hc w < EdgeLift.distance g hc v →
+      Paths.Route g hc w p → Paths.Route g hc v (EdgeLift.edgeFlip e p)
+def Paths.Family : {V E : Type} →
+  [DecidableEq E] → (g : EdgeLift.Graph V E) → EdgeLift.Connected g → (V → Bool) → (V → EdgeLift.Wires E) → Prop :=
+fun {V E} [DecidableEq E] g hc lit p => ∀ (v : V), if lit v = true then Paths.Route g hc v (p v) else p v = Paths.zero
+def ReachCoh.HasDifference : {V E : Type} →
+  [DecidableEq V] →
+    [DecidableEq E] →
+      (g : EdgeLift.Graph V E) → EdgeLift.Connected g → (V → Bool) → EdgeLift.Wires E → EdgeLift.Wires E → Prop :=
+fun {V E} [DecidableEq V] [DecidableEq E] g hc b s d =>
+  ∃ t u, Paths.Terminal g hc b s t ∧ Paths.Terminal g hc b s u ∧ Paths.add t u = d
+def ReachCoh.Collision : {V E : Type} →
+  [DecidableEq V] →
+    [DecidableEq E] →
+      (g : EdgeLift.Graph V E) → EdgeLift.Connected g → (V → Bool) → EdgeLift.Wires E → (E → Bool) → Prop :=
+fun {V E} [DecidableEq V] [DecidableEq E] g hc b s visible =>
+  ∃ t u,
+    Paths.Terminal g hc b s t ∧
+      Paths.Terminal g hc b s u ∧ t ≠ u ∧ Coherence.outside visible t = Coherence.outside visible u
+def Coherence.outside : {E : Type} → (E → Bool) → EdgeLift.Wires E → EdgeLift.Wires E :=
+fun {E} seen a => { bit := fun e => if seen e = true then false else a.bit e, output := a.output }
+def Coherence.kernel : {V E : Type} → [DecidableEq V] → EdgeLift.Graph V E → (E → Bool) → EdgeLift.Wires E → Prop :=
+fun {V E} [DecidableEq V] g seen c =>
+  (Counting.syndrome g c = fun x => false) ∧ Coherence.outside seen c = Coherence.zero
+def LocalDiff.Few : {E : Type} → (EdgeLift.Wires E → Prop) → Prop :=
+fun {E} P => ∀ (a b c d : EdgeLift.Wires E), P a → P b → P c → P d → a = b ∨ a = c ∨ a = d ∨ b = c ∨ b = d ∨ c = d
+def LocalDiff.Compress : {E : Type} → (EdgeLift.Wires E → Prop) → Prop :=
+fun {E} P =>
+  ∀ (a b c d : EdgeLift.Wires E),
+    P a → P b → P c → P d → ∃ u v, P u ∧ P v ∧ Paths.add u v = Paths.add (Paths.add a b) (Paths.add c d)
+inductive LocalDiff.Span : {E : Type} → (EdgeLift.Wires E → Prop) → EdgeLift.Wires E → Prop
+number of parameters: 2
+constructors:
+LocalDiff.Span.nil : ∀ {E : Type} {R : EdgeLift.Wires E → Prop}, LocalDiff.Span R Paths.zero
+LocalDiff.Span.step : ∀ {E : Type} {R : EdgeLift.Wires E → Prop} {a d : EdgeLift.Wires E},
+  R a → LocalDiff.Span R d → LocalDiff.Span R (Paths.add a d)
+def LocalDiff.Lamps : {V E : Type} →
+  [DecidableEq V] →
+    [DecidableEq E] →
+      (g : EdgeLift.Graph V E) →
+        EdgeLift.Connected g → (V → Bool) → EdgeLift.Wires E → ((EdgeLift.Wires E → Prop) → Prop) → Prop :=
+fun {V E} [DecidableEq V] [DecidableEq E] g hc b s Q =>
+  ∀ (v : V), (EdgeLift.view g b s).bad v = true → Q (Paths.Route g hc v)
+def LocalDiff.one : LocalDiff.Four → EdgeLift.Wires LocalDiff.Four :=
+fun i => { bit := fun j => decide (i = j), output := true }
+LocalDiff.few_compress {E : Type} {P : EdgeLift.Wires E → Prop} (h : LocalDiff.Few P) : LocalDiff.Compress P
+LocalDiff.zero_realized {V E : Type} [DecidableEq V] [DecidableEq E] {g : EdgeLift.Graph V E}
+  {hc : EdgeLift.Connected g} {b : V → Bool} {s : EdgeLift.Wires E} : ReachCoh.HasDifference g hc b s Paths.zero
+LocalDiff.xor_realized {V E : Type} [DecidableEq V] [DecidableEq E] {g : EdgeLift.Graph V E} {hc : EdgeLift.Connected g}
+  {b : V → Bool} {s : EdgeLift.Wires E} (h : LocalDiff.Lamps g hc b s LocalDiff.Compress) {x y : EdgeLift.Wires E}
+  (hx : ReachCoh.HasDifference g hc b s x) (hy : ReachCoh.HasDifference g hc b s y) :
+  ReachCoh.HasDifference g hc b s (Paths.add x y)
+LocalDiff.span_realized {V E : Type} [DecidableEq V] [DecidableEq E] {g : EdgeLift.Graph V E}
+  {hc : EdgeLift.Connected g} {b : V → Bool} {s : EdgeLift.Wires E} (h : LocalDiff.Lamps g hc b s LocalDiff.Compress)
+  (d : EdgeLift.Wires E) : LocalDiff.Span (ReachCoh.HasDifference g hc b s) d ↔ ReachCoh.HasDifference g hc b s d
+LocalDiff.collision_span {V E : Type} [DecidableEq V] [DecidableEq E] {g : EdgeLift.Graph V E}
+  {hc : EdgeLift.Connected g} {b : V → Bool} {s : EdgeLift.Wires E} (h : LocalDiff.Lamps g hc b s LocalDiff.Few)
+  (S : E → Bool) :
+  ReachCoh.Collision g hc b s S ↔
+    ∃ d, d ≠ Paths.zero ∧ Coherence.kernel g S d ∧ LocalDiff.Span (ReachCoh.HasDifference g hc b s) d
+LocalDiff.four_fail : ¬LocalDiff.Compress fun w => ∃ i, w = LocalDiff.one i
+'LocalDiff.few_compress' depends on axioms: [propext, Quot.sound]
+'LocalDiff.zero_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalDiff.xor_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalDiff.span_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalDiff.collision_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalDiff.four_fail' does not depend on any axioms
+LocalDiff 6 targets NDJSON SHA-256 3f1c681729f55ae410cb5a2de8d0210cc93e18555a4c188f518bf589c19ecb6c
+axioms, theorems incl. dependencies, lines (['Classical.choice', 'Quot.sound', 'propext'], 941, 132138)
+Checked 1974 declarations with no errors
+def Audit14.encodes : {Z T : Type} → (T → Bool) → EdgeLift.Wires (Matching.Wire Z T) → Prop :=
+fun {Z T} p s => ∀ (u : T), s.bit (Matching.Wire.left u) = p u ∧ s.bit (Matching.Wire.right u) = p u
+def Audit14.observed : {V E : Type} →
+  [DecidableEq V] → EdgeLift.Graph V E → (E → Bool) → EdgeLift.Wires E → (V → Bool) × (E → Bool) :=
+fun {V E} [DecidableEq V] g seen s => (Counting.syndrome g s, fun e => if seen e = true then s.bit e else false)
+Audit14.assigned_not_stable :
+  (∀ (x : Unit), ∃ h, Audit14.valid x h) ∧
+    (∀ (x : Unit) (h : Nat → Nat), Audit14.valid x h → Audit14.label x h = 0) ∧
+      ¬∃ y, Durable.Eventual Audit14.succStep 0 (fun i => i % 2) y
+Audit14.hidden_completions {V E : Type} [DecidableEq V] (g : EdgeLift.Graph V E) [DecidableEq E]
+  [DecidableEq ((V → Bool) × (E → Bool))] (seen : E → Bool) (a b : EdgeLift.Wires E) :
+  Counting.multiplicity (Counting.allWires g) (Audit14.observed g seen) (Audit14.observed g seen a) =
+    Counting.multiplicity (Counting.allWires g) (Audit14.observed g seen) (Audit14.observed g seen b)
+Audit14.decode_unique {Z T : Type} {p r : T → Bool} {s : EdgeLift.Wires (Matching.Wire Z T)} (a : Audit14.encodes p s)
+  (b : Audit14.encodes r s) : p = r
+Audit14.prescribed_matching {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Matching.Instance X Y Z T) {p : T → Bool} (h : Matching.Perfect I p) :
+  ∃ f,
+    Audit14.encodes p f ∧
+      Matching.Stop I f ∧
+        Matching.pin f ∧
+          f.output = false ∧
+            ∀ (k : Nat),
+              Matching.Run I k Matching.initial f ↔ 8 * I.zs.items.length ≤ k ∧ k ≤ 10 * I.zs.items.length ∧ k % 2 = 0
+Audit14.prescribed_priority {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Matching.Instance X Y Z T) {p : T → Bool} (h : Matching.Perfect I p) :
+  ∃ f,
+    Audit14.encodes p f ∧
+      Matching.Stop I f ∧
+        Matching.pin f ∧
+          f.output = false ∧
+            ∀ (pick : EdgeLift.Wires (Matching.Wire Z T) → Matching.Node X Y Z T),
+              Timed.Priority (Matching.graph I) ⋯ Matching.inputs pick →
+                Timed.Guided (Matching.graph I) ⋯ Matching.inputs pick (10 * I.zs.items.length) Matching.initial f
+Audit14.decode_reachable {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Matching.Instance X Y Z T) {n : Nat} {s : EdgeLift.Wires (Matching.Wire Z T)}
+  (r : Matching.Run I n Matching.initial s) (ok : Matching.pin s) : ∃ p, Matching.Perfect I p ∧ Audit14.encodes p s
+Audit14.terminal_unique {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Matching.Instance X Y Z T) {s t : EdgeLift.Wires (Matching.Wire Z T)} {m n : Nat} {p : T → Bool}
+  (rs : Matching.Run I m Matching.initial s) (hs : Matching.Stop I s) (gs : Matching.pin s) (es : Audit14.encodes p s)
+  (rt : Matching.Run I n Matching.initial t) (ht : Matching.Stop I t) (gt : Matching.pin t) (et : Audit14.encodes p t) :
+  s = t
+'Audit14.assigned_not_stable' depends on axioms: [propext, Quot.sound]
+'Audit14.hidden_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.decode_unique' depends on axioms: [Quot.sound]
+'Audit14.prescribed_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.prescribed_priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.decode_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.terminal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit14 7 targets NDJSON SHA-256 890b1a9f4dbfa479233bfe84b2d5839d1af0b1471a1dbc448ea816013ffe2a18
+axioms, theorems incl. dependencies, lines (['Classical.choice', 'Quot.sound', 'propext'], 1499, 295638)
+Checked 2782 declarations with no errors
+structure ReachCoh.PairedGraph (I B : Type) : Type
+number of parameters: 2
+fields:
+  ReachCoh.PairedGraph.es : List (ReachCoh.Edge I)
+  ReachCoh.PairedGraph.once : self.es.Nodup
+  ReachCoh.PairedGraph.covers : ∀ (e : ReachCoh.Edge I), e ∈ self.es
+  ReachCoh.PairedGraph.ends : ReachCoh.Ends I B
+  ReachCoh.PairedGraph.distinct : ∀ (e : ReachCoh.Edge I), self.ends e false ≠ self.ends e true
+constructor:
+  ReachCoh.PairedGraph.mk {I B : Type} (es : List (ReachCoh.Edge I)) (once : es.Nodup)
+    (covers : ∀ (e : ReachCoh.Edge I), e ∈ es) (ends : ReachCoh.Ends I B)
+    (distinct : ∀ (e : ReachCoh.Edge I), ends e false ≠ ends e true) : ReachCoh.PairedGraph I B
+def ReachCoh.thin : {I : Type} → (ReachCoh.Edge I → Bool) → Prop :=
+fun {I} d => ∀ (i : I), ¬(d (i, false) = true ∧ d (i, true) = true)
+def ReachCoh.valid : {I : Type} → (I → Bool) → (ReachCoh.Edge I → Bool) → Prop :=
+fun {I} p x => ∀ (e : ReachCoh.Edge I), x e = true → ReachCoh.active p e = true
+def ReachCoh.active : {I : Type} → (I → Bool) → ReachCoh.Edge I → Bool :=
+fun {I} p e => e.snd == p e.fst
+def ReachCoh.boundary : {I B : Type} →
+  [DecidableEq B] → List (ReachCoh.Edge I) → ReachCoh.Ends I B → (ReachCoh.Edge I → Bool) → B → Bool :=
+fun {I B} [DecidableEq B] es ends d v =>
+  Endpoint.parity es fun e => d e && (decide (ends e false = v) ^^ decide (ends e true = v))
+def ReachCoh.arrivals : {I B : Type} →
+  [DecidableEq B] → List (ReachCoh.Edge I) → ReachCoh.Ends I B → (I → Bool) → (ReachCoh.Edge I → Bool) → B → Bool :=
+fun {I B} [DecidableEq B] es ends p x v => Endpoint.parity es fun e => ReachCoh.active p e && decide (ends e (x e) = v)
+def ReachCoh.obs : {I : Type} → (I → Bool) → (ReachCoh.Edge I → Bool) → ReachCoh.Edge I → Bool × Bool :=
+fun {I} p x e => (ReachCoh.active p e && !x e, ReachCoh.active p e && x e)
+def ReachCoh.hidden : {I B : Type} →
+  [DecidableEq B] → ReachCoh.PairedGraph I B → (I → Bool) → (ReachCoh.Edge I → Bool) → (I → Bool) × (B → Bool) :=
+fun {I B} [DecidableEq B] G p x => (p, ReachCoh.arrivals G.es G.ends p x)
+@[reducible] def ExactMask.Mask : Type → Type :=
+fun I => ReachCoh.Edge I → Bool × Bool
+def ExactMask.double : {I : Type} → (ReachCoh.Edge I → Bool) → ExactMask.Mask I :=
+fun {I} d e => (d e, d e)
+def ExactMask.diff : {I : Type} → ExactMask.Mask I → ExactMask.Mask I → ExactMask.Mask I :=
+fun {I} a b e => ((a e).fst ^^ (b e).fst, (a e).snd ^^ (b e).snd)
+def ExactMask.Admissible : {I V : Type} →
+  [DecidableEq V] → ReachCoh.PairedGraph I V → (ReachCoh.Edge I → Bool) → Prop :=
+fun {I V} [DecidableEq V] G d => ReachCoh.thin d ∧ ReachCoh.boundary G.es G.ends d = fun x => false
+def ExactMask.Realizes : {I V : Type} → [DecidableEq V] → ReachCoh.PairedGraph I V → ExactMask.Mask I → Prop :=
+fun {I V} [DecidableEq V] G m =>
+  ∃ p q x y,
+    ReachCoh.valid p x ∧
+      ReachCoh.valid q y ∧
+        ReachCoh.hidden G p x = ReachCoh.hidden G q y ∧ ExactMask.diff (ReachCoh.obs p x) (ReachCoh.obs q y) = m
+ExactMask.injective {I : Type} {a b : ReachCoh.Edge I → Bool} (h : ExactMask.double a = ExactMask.double b) : a = b
+ExactMask.both_flip {I : Type} {p : I → Bool} {x y : ReachCoh.Edge I → Bool} (vx : ReachCoh.valid p x)
+  (vy : ReachCoh.valid p y) :
+  ExactMask.diff (ReachCoh.obs p x) (ReachCoh.obs p y) = ExactMask.double (ReachCoh.plus x y)
+ExactMask.exact_iff {I V : Type} [DecidableEq V] (G : ReachCoh.PairedGraph I V) (m : ExactMask.Mask I) :
+  ExactMask.Realizes G m ↔ ∃ d, ExactMask.Admissible G d ∧ ExactMask.double d = m
+ExactMask.one_side_impossible {I V : Type} [DecidableEq V] (G : ReachCoh.PairedGraph I V) (m : ExactMask.Mask I)
+  (e : ReachCoh.Edge I) (bad : (m e).fst ≠ (m e).snd) : ¬ExactMask.Realizes G m
+ReachCoh.paired_records {I B : Type} [DecidableEq B] (G : ReachCoh.PairedGraph I B) :
+  (∃ p q x y,
+      ReachCoh.valid p x ∧
+        ReachCoh.valid q y ∧ ReachCoh.obs p x ≠ ReachCoh.obs q y ∧ ReachCoh.hidden G p x = ReachCoh.hidden G q y) ↔
+    ∃ d, ReachCoh.thin d ∧ (d ≠ fun x => false) ∧ ReachCoh.boundary G.es G.ends d = fun x => false
+ReachCoh.invalid_padding :
+  ∃ p x y, ReachCoh.valid p x ∧ ¬ReachCoh.valid p y ∧ x ≠ y ∧ ReachCoh.obs p x = ReachCoh.obs p y
+ReachCoh.toggle_preserves {I B : Type} [DecidableEq B] (G : ReachCoh.PairedGraph I B) {p : I → Bool}
+  {x d : ReachCoh.Edge I → Bool} (vx : ReachCoh.valid p x) (vd : ReachCoh.valid p d) :
+  ReachCoh.hidden G p x = ReachCoh.hidden G p (ReachCoh.plus x d) ↔ ReachCoh.boundary G.es G.ends d = fun x => false
+'ExactMask.injective' depends on axioms: [Quot.sound]
+'ExactMask.both_flip' depends on axioms: [propext, Quot.sound]
+'ExactMask.exact_iff' depends on axioms: [propext, Quot.sound]
+'ExactMask.one_side_impossible' depends on axioms: [propext, Quot.sound]
+'ReachCoh.paired_records' depends on axioms: [propext, Quot.sound]
+'ReachCoh.invalid_padding' depends on axioms: [propext, Quot.sound]
+'ReachCoh.toggle_preserves' depends on axioms: [propext, Quot.sound]
+ExactMask 7 targets NDJSON SHA-256 322b3544f5f07c5d7585fe127f42534c9ea03ef11a71bad481642a53ac52fcb7
+axioms, theorems incl. dependencies, lines (['Quot.sound', 'propext'], 222, 31212)
+Checked 606 declarations with no errors
+OK

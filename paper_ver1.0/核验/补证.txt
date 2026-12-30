@@ -1,0 +1,52 @@
+def Audit14.encodes : {Z T : Type} → (T → Bool) → Wires (Wire Z T) → Prop :=
+fun {Z T} p s => ∀ (u : T), s.bit (Wire.left u) = p u ∧ s.bit (Wire.right u) = p u
+def Audit14.observed : {V E : Type} → [DecidableEq V] → Graph V E → (E → Bool) → Wires E → (V → Bool) × (E → Bool) :=
+fun {V E} [DecidableEq V] g seen s => (Counting.syndrome g s, fun e => if seen e = true then s.bit e else false)
+Questions.title_iff {X H Y : Type} (legal : X → H → Prop) (F : X → H → Y) (f : X → Y)
+  (existsRun : ∀ (x : X), ∃ h, legal x h) :
+  (∀ (x : X) (h : H), legal x h → F x h = f x) ↔ ∀ (x : X) (y : Y), (∃ h, legal x h ∧ F x h = y) ↔ y = f x
+MatchingBounds.same_terminal_exact {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {p : T → Bool} (perfect : Perfect I p) :
+  ∃ f,
+    Stop I f ∧
+      pin f ∧
+        f.output = false ∧
+          ∀ (k : Nat), Run I k initial f ↔ 8 * I.zs.items.length ≤ k ∧ k ≤ 10 * I.zs.items.length ∧ k % 2 = 0
+Audit14.prescribed_matching {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {p : T → Bool} (h : Perfect I p) :
+  ∃ f,
+    encodes p f ∧
+      Stop I f ∧
+        pin f ∧
+          f.output = false ∧
+            ∀ (k : Nat), Run I k initial f ↔ 8 * I.zs.items.length ≤ k ∧ k ≤ 10 * I.zs.items.length ∧ k % 2 = 0
+Audit14.hidden_completions {V E : Type} [DecidableEq V] (g : Graph V E) [DecidableEq E]
+  [DecidableEq ((V → Bool) × (E → Bool))] (seen : E → Bool) (a b : Wires E) :
+  Counting.multiplicity (Counting.allWires g) (observed g seen) (observed g seen a) =
+    Counting.multiplicity (Counting.allWires g) (observed g seen) (observed g seen b)
+'Audit14.assigned_not_stable' depends on axioms: [propext, Quot.sound]
+'Audit14.decode_unique' depends on axioms: [Quot.sound]
+'Audit14.prescribed_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit14.prescribed_priority {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {p : T → Bool} (h : Perfect I p) :
+  ∃ f,
+    encodes p f ∧
+      Stop I f ∧
+        pin f ∧
+          f.output = false ∧
+            ∀ (pick : Wires (Wire Z T) → Node X Y Z T),
+              Timed.Priority (graph I) ⋯ inputs pick →
+                Timed.Guided (graph I) ⋯ inputs pick (10 * I.zs.items.length) initial f
+Audit14.decode_reachable {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {n : Nat} {s : Wires (Wire Z T)} (r : Run I n initial s) (ok : pin s) :
+  ∃ p, Perfect I p ∧ encodes p s
+'Audit14.prescribed_priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.decode_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit14.terminal_unique {X Y Z T : Type} [DecidableEq X] [DecidableEq Y] [DecidableEq Z] [DecidableEq T]
+  (I : Instance X Y Z T) {s t : Wires (Wire Z T)} {m n : Nat} {p : T → Bool} (rs : Run I m initial s) (hs : Stop I s)
+  (gs : pin s) (es : encodes p s) (rt : Run I n initial t) (ht : Stop I t) (gt : pin t) (et : encodes p t) : s = t
+'Audit14.terminal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit14.hidden_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modules: Audit14, Coherence, Counting, EdgeLift, Endpoint, Lengths, Matching, MatchingBounds, Paths, Questions, Stability, Timed, TimedMatching
+OK: 6e8a3a4f3b53f617e38ba99e05446666c2300399551aebc955445f3258951681

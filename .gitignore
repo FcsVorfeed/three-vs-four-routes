@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+*.olean
+*.ilean
+*.ndjson
+paper_ver1.0/排版/排印.pdf
+paper_ver1.0/排版/titles.json
+paper_ver1.0/排版/page*.png

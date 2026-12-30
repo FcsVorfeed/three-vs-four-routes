@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Retain the distributed byte sequences for the checksums and Lean source logs.
+paper_ver1.0/** -text whitespace=cr-at-eol,-blank-at-eof
+*.pdf binary

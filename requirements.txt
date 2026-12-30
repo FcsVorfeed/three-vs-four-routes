@@ -1,0 +1,2 @@
+# Only test_audit.py, test_cuts.py and test_width.py need NetworkX.
+networkx==3.7

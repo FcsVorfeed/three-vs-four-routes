@@ -1,0 +1,50 @@
+@page {size: A4; margin: 0}
+:root {--dark:#152d42;--muted:#485f70;--sea:#05695e;--tint:#edf6f4;--rust:#a34d29;--rule:#c5d7da}
+* {box-sizing:border-box}
+body {margin:0; background:#e8eff1; font:16px/1.78 "Segoe UI","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; color:var(--dark)}
+article {position:relative; width:210mm; margin:24px auto; background:white; padding:15mm 17.5mm; box-shadow:0 2px 14px #132c4420}
+header,footer {font-size:12px;line-height:1.45;display:flex;justify-content:space-between;align-items:center;letter-spacing:.55px;color:var(--muted)}
+header {border-bottom:1px solid var(--rule);padding-bottom:10px;margin-bottom:21px}
+header b {color:var(--sea);border-left:4px solid var(--rust);padding-left:11px}
+footer {margin-top:24px;border-top:1px solid var(--rule);padding-top:9px}
+footer a {text-decoration:none;color:inherit}
+footer b {color:var(--sea);font-size:15px}
+h1,h2,h3 {color:#102e47;font-weight:700;line-height:1.42;margin:0 0 .64em}
+h1 {font-size:2em;letter-spacing:.03em}h2 {font-size:1.54em}h3 {font-size:1.15em;margin:1.05em 0 .44em;color:var(--sea)}
+p,ul,ol {margin:.66em 0} p{text-align:left;line-break:strict}
+ul,ol{padding-left:1.34em} li{margin:.42em 0;padding-left:.1em} li::marker{color:var(--sea)}
+strong {color:#084f52}
+#s1 main>p:first-of-type {color:var(--rust);font-size:.92em}
+#s1 blockquote {font-size:1.055em;font-weight:600}
+blockquote {margin:.94em 0; padding:.7em 1em; background:var(--tint);border-left:4px solid var(--sea)}
+blockquote p{margin:0}
+table {border-collapse:collapse;width:100%;font-size:.93em;line-height:1.54;margin:.85em 0}
+th,td {border-bottom:1px solid var(--rule); text-align:left; vertical-align:top;padding:.5em .6em}
+th {background:#e0efed;color:#07514d;border-top:1.5px solid #93b4b4}
+tbody tr:nth-child(even) {background:#f6f9fa}
+#s12 td:first-child,#s12 th:first-child{width:11%} #s12 td:nth-child(2){width:55%}
+#s20 td:first-child,#s21 td:first-child{width:25%}
+#s3 td:first-child,#s9 td:first-child{white-space:nowrap}
+#s20 td:first-child{overflow-wrap:anywhere}
+a {color:var(--sea);text-decoration-color:#83b4ac;text-underline-offset:3px}
+a:hover {color:var(--rust)}
+img {width:100%;height:auto;display:block;margin:1em 0}
+main .katex {font-size:1.04em} main .katex-display {color:#005550;font-size:1.12em;margin:.83em 0}
+main p>.katex,main li>.katex {display:inline-block;white-space:nowrap}
+main p:has(>.katex-display){margin:0}
+.refs p {text-align:left;overflow-wrap:anywhere;padding-left:2.1em;text-indent:-2.1em;margin:.82em 0}
+.refs p:first-of-type {padding-left:0;text-indent:0}
+nav {position:fixed;top:4vh;left:calc(50vw - 590px);max-height:91vh;overflow:auto;line-height:1.73;font-size:13px}
+nav strong{display:block;margin:0 0 10px}
+nav a {display:block;padding:2px 6px;text-decoration:none}
+@media screen and (max-width:1200px){nav{display:none}}
+@media screen and (max-width:820px){article{width:100%;margin:0 0 16px;padding:22px 5.5vw}h1,h2{font-size:1.42em}table{display:block;overflow:auto}td{min-width:94px}.katex-display{overflow:auto;padding:4px 0}header,footer{font-size:10px}}
+@media print {
+  nav{display:none}
+  body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  article {padding:12mm 17.5mm 14mm;margin:0;width:210mm;height:296.8mm;box-shadow:none;break-after:page}
+  article:last-child{break-after:auto}
+  main{display:flow-root}
+  header{margin-bottom:17px}
+  footer{position:absolute;left:17.5mm;right:17.5mm;bottom:10mm}
+}
